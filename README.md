@@ -1,3 +1,9 @@
+> **Ovia Inc fork** — We maintain this fork of [janestreet/agent_skills](https://github.com/janestreet/agent_skills), Jane Street's collection of skills for AI agents and chatbots, each skill a directory holding a SKILL.md of instructions an agent can load. The opening entry is socratic-tutor, which turns a model into a strict personal tutor: diagnostic first, a skill map with levels, one question at a time, spaced review, and a final assessment.
+>
+> **Story:** when a firm known for engineering rigour publishes its agent skills in the open, the set is worth shelf space on that fact alone — and the format matches the one our own skills practice uses, so patterns transfer directly. A tutoring skill built on the Socratic method also speaks to the study discipline our learning programmes run on. The fork sits on the skills shelf for study and evaluation as the upstream collection grows. Upstream credit: Jane Street. License: MIT (see LICENSE). The upstream project is documented below.
+
+---
+
 # Agent skills from Jane Street
 
 A collection of skills for AI agents and chatbots.
