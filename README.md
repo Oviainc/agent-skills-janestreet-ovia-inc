@@ -6,7 +6,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This fork holds Jane Street's collection of skills for AI agents and chatbots, each skill a directory holding a SKILL.md of instructions an agent can load. The opening entry is socratic-tutor, which turns a model into a strict personal tutor: diagnostic first, a skill map with levels, one question at a time, spaced review, and a final assessment.
 
@@ -20,11 +20,11 @@ The fork joined the collection from the weekly top-repositories digest in Novemb
 
 ## Français
 
-Ce dépôt est un fork de janestreet/agent_skills, dont le code reste inchangé depuis le point de fork; les ajouts OVIA se limitent à cet en-tête et aux métadonnées du dépôt. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end. La collection rassemble les compétences que Jane Street publie pour les agents IA et les robots conversationnels, chaque compétence formant un dossier avec un fichier SKILL.md d'instructions chargeables par un agent; la première entrée, socratic-tutor, transforme un modèle en tuteur personnel strict fondé sur la méthode socratique. Le fork siège sur l'étagère des compétences, comme référence de format et de rigueur pour notre propre pratique des compétences. Licence MIT conservée, crédit à Jane Street.
+Ce dépôt est un fork de janestreet/agent_skills, dont le code reste inchangé depuis le point de fork; les ajouts OVIA se limitent à cet en-tête et aux métadonnées du dépôt. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end. La collection rassemble les compétences que Jane Street publie pour les agents IA et les robots conversationnels, chaque compétence formant un dossier avec un fichier SKILL.md d'instructions chargeables par un agent; la première entrée, socratic-tutor, transforme un modèle en tuteur personnel strict fondé sur la méthode socratique. Le fork siège sur l'étagère des compétences, comme référence de format et de rigueur pour notre propre pratique des compétences. Licence MIT conservée, crédit à Jane Street.
 
 ## Español
 
-Este repositorio es un fork de janestreet/agent_skills, cuyo código permanece sin cambios desde el punto de fork; las adiciones de OVIA se limitan a este encabezado y a los metadatos del repositorio. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end. La colección reúne las habilidades que Jane Street publica para agentes de IA y chatbots, cada habilidad como una carpeta con un archivo SKILL.md de instrucciones que un agente puede cargar; la primera entrada, socratic-tutor, convierte un modelo en un tutor personal estricto basado en el método socrático. El fork ocupa la estantería de habilidades, como referencia de formato y de rigor para nuestra propia práctica de habilidades. Licencia MIT conservada, crédito a Jane Street.
+Este repositorio es un fork de janestreet/agent_skills, cuyo código permanece sin cambios desde el punto de fork; las adiciones de OVIA se limitan a este encabezado y a los metadatos del repositorio. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end. La colección reúne las habilidades que Jane Street publica para agentes de IA y chatbots, cada habilidad como una carpeta con un archivo SKILL.md de instrucciones que un agente puede cargar; la primera entrada, socratic-tutor, convierte un modelo en un tutor personal estricto basado en el método socrático. El fork ocupa la estantería de habilidades, como referencia de formato y de rigor para nuestra propia práctica de habilidades. Licencia MIT conservada, crédito a Jane Street.
 
 ---
 
